@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz Bom Dia & Cia - Ganhe seu prêmio!</title>
+  <link rel="stylesheet" href="/1-Style/style.css" />
+</head>
+<body>
+  <h1>Quiz Bom Dia & Cia</h1>
+  <p>Responda as perguntas e ganhe um prêmio divertido no final!</p>
+
+  <div id="quizContainer">
+    <div id="pergunta"></div>
+    <div id="opcoes"></div>
+  </div>
+
+  <div id="resultadoContainer" style="display:none; flex-direction: column; align-items: center;">
+    <div id="slotMachine" title="Clique na alavanca para girar a roleta!">
+      <img id="slotImage" src="https://th.bing.com/th/id/R.96dc50ce0b1e9dc0df420fc247ce0063?rik=EXIScAiJVHWk9g&riu=http%3a%2f%2ff.i.uol.com.br%2ff5%2fgeral%2fimages%2f12060704.jpeg&ehk=rxHZ0KRUgtcyxQF0N3reiZMO%2f3htnVeGWDpmduztpJ4%3d&risl=&pid=ImgRaw&r=0" alt="Roleta" />
+    </div>
+    <div id="lever" title="Clique para girar" style="width: 50px; height: 50px; background: #0077cc; margin: 20px; cursor: pointer;"></div>
+    <div id="diagnosticoContainer" style="margin-top: 20px; font-size: 1.2em;"></div>
+    <button class="btn-restart" style="display:none;">Jogar novamente</button>
+  </div>
+
+  <script type="module" src="/2-Javascript/quiz.js"></script>
+  <script src="/2-Javascript/perguntas.js"></script>
+</body>
+</html>
